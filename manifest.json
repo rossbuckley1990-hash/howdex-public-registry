@@ -4,21 +4,20 @@
   "procedures": [
     {
       "id": "docker_compose_health_recovery",
-      "title": "docker compose health recovery"
+      "title": "Recover a Docker Compose service with a failed health policy"
     },
     {
       "id": "macgyver_zb2_decoder",
-      "title": "macgyver zb2 decoder"
+      "title": "Recover the validated TARGET from a ZB2 binary fixture"
     },
     {
       "id": "node_missing_dependency",
-      "title": "node missing dependency"
+      "title": "Recover a Node application with a missing dependency"
     },
     {
       "id": "polyglot_openssl_sha256_reverse_seed",
-      "title": "polyglot openssl sha256 reverse seed"
+      "title": "Derive an OpenSSL password from a reversed seed"
     }
   ],
-  "updated_at": "2026-06-25T00:00:00Z",
   "version": "1.0.0"
 }
