@@ -3,24 +3,20 @@
   "procedure_count": 4,
   "procedures": [
     {
-      "id": "howdex.docker_compose_health_recovery",
-      "status": "verified",
-      "title": "Recover a Docker Compose service with a failed health policy"
+      "id": "docker_compose_health_recovery",
+      "title": "docker compose health recovery"
     },
     {
-      "id": "howdex.macgyver_zb2_decoder",
-      "status": "verified",
-      "title": "Recover the validated TARGET from a ZB2 binary fixture"
+      "id": "macgyver_zb2_decoder",
+      "title": "macgyver zb2 decoder"
     },
     {
-      "id": "howdex.node_missing_dependency",
-      "status": "verified",
-      "title": "Recover a Node application with a missing dependency"
+      "id": "node_missing_dependency",
+      "title": "node missing dependency"
     },
     {
-      "id": "howdex.polyglot_openssl_sha256_reverse_seed",
-      "status": "verified",
-      "title": "Derive an OpenSSL password from a reversed seed"
+      "id": "polyglot_openssl_sha256_reverse_seed",
+      "title": "polyglot openssl sha256 reverse seed"
     }
   ],
   "updated_at": "2026-06-25T00:00:00Z",
