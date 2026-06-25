@@ -1,0 +1,28 @@
+{
+  "format": "howdex-public-registry",
+  "procedure_count": 4,
+  "procedures": [
+    {
+      "id": "howdex.docker_compose_health_recovery",
+      "status": "verified",
+      "title": "Recover a Docker Compose service with a failed health policy"
+    },
+    {
+      "id": "howdex.macgyver_zb2_decoder",
+      "status": "verified",
+      "title": "Recover the validated TARGET from a ZB2 binary fixture"
+    },
+    {
+      "id": "howdex.node_missing_dependency",
+      "status": "verified",
+      "title": "Recover a Node application with a missing dependency"
+    },
+    {
+      "id": "howdex.polyglot_openssl_sha256_reverse_seed",
+      "status": "verified",
+      "title": "Derive an OpenSSL password from a reversed seed"
+    }
+  ],
+  "updated_at": "2026-06-25T00:00:00Z",
+  "version": "1.0.0"
+}
